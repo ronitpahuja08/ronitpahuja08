@@ -3,13 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ronit-pahuja-a13507378/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-0A66C2?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/ronit-pahuja/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-0A66C2?style=flat-square" /></a>
   <img alt="Focus: AI products and automation" src="https://img.shields.io/badge/Focus-AI_products_%26_automation-303b50?style=flat-square" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1500&color=69E4BD&center=true&vCenter=true&width=700&lines=Building+AI+products+%26+useful+automations;Turning+ideas+into+working+prototypes" alt="Building AI products and useful automations · Turning ideas into working prototypes" />
 </p>
+
+**[Portfolio →](https://ronit-pahuja-portfolio.vercel.app/)**
 
 ## Hey, I'm Ronit 👋
 
@@ -36,6 +38,12 @@ I built a system of **12 specialised AI agents** to automate ParalaxAI’s outre
 
 | Project | What it does | Project stack |
 | :--- | :--- | :--- |
+| **[Serein](https://github.com/ronitpahuja08/serein-beauty-agent)** | Beauty and personal-care assistant with cited RAG answers, ingredient-label review, and retailer comparisons for matching packs. | Python · Gemini · Ollama · RAG |
+| **[Referee](https://github.com/ronitpahuja08/referee)** | Co-built a research verification tool that recomputes numerical claims from source data and retains reproducible objections as tests. | Python · Data verification |
+| **[Saakh](https://github.com/ronitpahuja08/saakh)** | Voice-led small-business credit interview prototype with confirmed answers and transparent bank-statement cross-checks. | Voice AI · Fintech |
+| **[cIAo Forge](https://github.com/ronitpahuja08/ciao-forge)** | VS Code coding agent powered by TrueForge, with context retrieval, streamed edits, and per-hunk review. | TypeScript · VS Code · TrueForge |
+| **[EvalForge](https://github.com/ronitpahuja08/evalforge)** | Local evaluation harness with JSONL cases, deterministic answer and citation checks, structured traces, and reproducible reports. | Python · AI evaluation |
+| **[TraceLens](https://github.com/ronitpahuja08/tracelens)** | In development: local JSON trace importer that summarizes agent events, errors, elapsed time, and reported token usage. | Python · Agent tooling |
 | **[Brain](https://github.com/ronitpahuja08/Brain)** | Extends CompanyBrain, a self-hosted company knowledge platform, with safer deployment defaults, configuration checks, and retrieval quality benchmarks. | TypeScript · PostgreSQL · pgvector |
 | **[SafeSignal](https://github.com/ronitpahuja08/ai-women-safety-system)** | Co-built a personal safety prototype with manual SOS, opt-in location sharing, check-in reminders, and optional trusted-contact SMS. | Python · JavaScript · Twilio |
 | **[ALGO](https://github.com/ronitpahuja08/ALGO)** | Interactive collision detection lab that visualizes rectangle overlap with mouse, touch, or keyboard controls and includes tests for edge cases. | JavaScript · p5.js · p5.play |
@@ -49,6 +57,10 @@ I built a system of **12 specialised AI agents** to automate ParalaxAI’s outre
 | **[Engineering Practice Lab](https://github.com/ronitpahuja08/engineering-practice-lab)** | A public workspace for algorithm and JavaScript exercises, with issues, tests, design notes, and pull requests. | JavaScript · GitHub |
 
 **[Explore all repositories →](https://github.com/ronitpahuja08?tab=repositories)**
+
+## Other repositories
+
+[Argus](https://github.com/ronitpahuja08/Argus), [Latheport](https://github.com/ronitpahuja08/Latheport), and [Zed](https://github.com/ronitpahuja08/zed) are upstream-derived repositories; their original authors retain credit. [RTY Hackathon](https://github.com/ronitpahuja08/RTY-Hackathon) contains the event starter and brief. [Masters Union Nations](https://github.com/ronitpahuja08/masters-union-nations) is a conference website co-built as Tech Lead.
 
 ## Project stack & tools
 
@@ -70,4 +82,4 @@ Badges show technologies used in my AI-assisted projects.
 
 Interested in hackathon teams building **AI agents, practical automation, fintech, and simpler business workflows**. I bring product thinking, hands-on prototyping with AI, and clear communication.
 
-**[Connect on LinkedIn →](https://www.linkedin.com/in/ronit-pahuja-a13507378/)**
+**[Connect on LinkedIn →](https://www.linkedin.com/in/ronit-pahuja/)**
