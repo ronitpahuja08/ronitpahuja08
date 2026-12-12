@@ -47,6 +47,12 @@ I built a system of **12 specialised AI agents** to automate ParalaxAI’s outre
 
 Each repository starts with a walkthrough, setup or example commands, and a clear account of what the evidence establishes.
 
+### Try an example
+
+- **[EvalForge regression walkthrough](https://github.com/ronitpahuja08/evalforge#readme):** run a passing evaluation and a deliberately failing refund-policy case, then compare their results.
+- **[TraceLens sample output](https://github.com/ronitpahuja08/tracelens#readme):** see an illustration of the current command-line trace summary; the visual viewer is planned.
+- **[Grounded RAG retrieval case study](https://github.com/ronitpahuja08/grounded-rag/blob/feature/semantic-retrieval/docs/retrieval-case-study.md):** reproduce a useful match and an irrelevant result. This example is on a feature branch in an open pull request.
+
 ### Explore by area
 
 - **RAG and evaluation:** [Serein](https://github.com/ronitpahuja08/serein-beauty-agent), [EvalForge](https://github.com/ronitpahuja08/evalforge), [Referee](https://github.com/ronitpahuja08/referee), [Grounded RAG](https://github.com/ronitpahuja08/grounded-rag).
